@@ -6,9 +6,8 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
-  // GitHub Pages serves from /VANTA.github.io subdirectory for project sites
-  // For user/org sites (maetriqs.github.io), basePath is empty
-  basePath: "",
+  basePath: "/VANTA.github.io",
+  assetPrefix: "/VANTA.github.io",
 };
 
 export default nextConfig;

@@ -4,14 +4,13 @@
   <meta charset="utf-8">
   <title>VANTA</title>
   <script>
-    // GitHub Pages SPA redirect
-    // Encode the current URL and redirect to the root index
-    // The app will decode and navigate to the correct route
+    // GitHub Pages SPA redirect for project page at /VANTA.github.io/
     var l = window.location;
+    var base = '/VANTA.github.io';
+    var route = l.pathname.replace(base, '').replace(/^\//, '');
     l.replace(
-      l.protocol + '//' + l.host + '/' +
-      l.pathname.split('/').slice(0, 1).join('/') + '/?/' +
-      l.pathname.slice(1).replace(/&/g, '~and~') +
+      l.protocol + '//' + l.host + base + '/?/' +
+      route.replace(/&/g, '~and~') +
       (l.search ? '&' + l.search.slice(1).replace(/&/g, '~and~') : '') +
       l.hash
     );
